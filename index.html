@@ -3,65 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>新生社團志願選填系統</title>
+    <title>社團志願選填系統</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen pb-12">
 
     <div class="max-w-6xl mx-auto px-4 py-8">
         <header class="text-center mb-8">
-            <h1 class="text-3xl font-extrabold text-indigo-700 tracking-tight sm:text-4xl">新生社團志願選填系統</h1>
+            <h1 class="text-3xl font-extrabold text-indigo-700 tracking-tight sm:text-4xl">社團志願選填系統</h1>
             <p class="mt-2 text-sm text-slate-500">請仔細閱讀社團介紹與最新注意事項後，依序選填您的志願。</p>
         </header>
 
-        <div class="bg-amber-50 border-l-4 border-amber-500 p-5 mb-8 rounded-r-lg shadow-xs">
+        <!-- 注意事項區塊 -->
+        <div class="bg-amber-50 border-l-4 border-amber-500 p-5 mb-8 rounded-r-lg shadow-sm">
             <h3 class="text-base font-bold text-amber-800 mb-4 flex items-center gap-2">
                 <svg class="h-5 w-5 text-amber-500 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor">
                     <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
                 </svg>
-                選填重要注意事項（請逐條閱讀並勾選確認）
+                ※注意事項（請逐條閱讀並勾選確認）
             </h3>
             
             <div id="precautions-container" class="space-y-3 text-sm">
                 <label class="flex items-start gap-3 bg-white/70 p-3 rounded border border-amber-200 cursor-pointer hover:bg-white transition shadow-2xs">
                     <input type="checkbox" required class="mt-0.5 h-5 w-5 text-indigo-600 focus:ring-indigo-500 border-slate-300 rounded cursor-pointer flex-shrink-0">
-                    <span class="leading-relaxed font-semibold text-red-700">
-                        📢 【校隊成員】不用選填社團。 <span class="text-red-500 font-bold">*</span>
+                    <span class="leading-relaxed text-slate-700">
+                        1. 每人只填一次，並至少填6個社團志願，至多16個，請勿重覆選填社團 <span class="text-red-500 font-bold">*</span>
                     </span>
                 </label>
 
                 <label class="flex items-start gap-3 bg-white/70 p-3 rounded border border-amber-200 cursor-pointer hover:bg-white transition shadow-2xs">
                     <input type="checkbox" required class="mt-0.5 h-5 w-5 text-indigo-600 focus:ring-indigo-500 border-slate-300 rounded cursor-pointer flex-shrink-0">
                     <span class="leading-relaxed text-slate-700">
-                        1. 社團選填<strong>一學年只選一次</strong>，請同學務必要慎重考慮。 <span class="text-red-500 font-bold">*</span>
+                        2. 社團每學年只選填一次，請同學務必要慎重考慮 <span class="text-red-500 font-bold">*</span>
                     </span>
                 </label>
 
                 <label class="flex items-start gap-3 bg-white/70 p-3 rounded border border-amber-200 cursor-pointer hover:bg-white transition shadow-2xs">
                     <input type="checkbox" required class="mt-0.5 h-5 w-5 text-indigo-600 focus:ring-indigo-500 border-slate-300 rounded cursor-pointer flex-shrink-0">
                     <span class="leading-relaxed text-slate-700">
-                        2. 對於<strong>需收取材料費</strong>的社團，請同學務必先<strong>徵詢家長的同意</strong>後再進行選填。 <span class="text-red-500 font-bold">*</span>
-                    </span>
-                </label>
-
-                <label class="flex items-start gap-3 bg-white/70 p-3 rounded border border-amber-200 cursor-pointer hover:bg-white transition shadow-2xs">
-                    <input type="checkbox" required class="mt-0.5 h-5 w-5 text-indigo-600 focus:ring-indigo-500 border-slate-300 rounded cursor-pointer flex-shrink-0">
-                    <span class="leading-relaxed text-slate-700">
-                        3. 若最後沒選到自己的志願社團或未在時間內選填社團者，則由<strong>學務處統一分配</strong>社團。 <span class="text-red-500 font-bold">*</span>
-                    </span>
-                </label>
-
-                <label class="flex items-start gap-3 bg-white/70 p-3 rounded border border-amber-200 cursor-pointer hover:bg-white transition shadow-2xs">
-                    <input type="checkbox" required class="mt-0.5 h-5 w-5 text-indigo-600 focus:ring-indigo-500 border-slate-300 rounded cursor-pointer flex-shrink-0">
-                    <span class="leading-relaxed text-slate-700">
-                        4. 每人<strong>只能填寫一次</strong>，且必須至少填滿 <strong>6 個不同的社團志願</strong>，至多可填 13 個。請勿在不同志願中重複選填相同的社團。 <span class="text-red-500 font-bold">*</span>
+                        3. 若最後沒選到自己的志願社團或未在時間內選填社團者，則由學務處統一分配社團 <span class="text-red-500 font-bold">*</span>
                     </span>
                 </label>
 
                 <label class="flex items-start gap-3 bg-amber-100/60 p-3 rounded border border-amber-300 cursor-pointer hover:bg-amber-100/90 transition shadow-2xs">
                     <input type="checkbox" required class="mt-0.5 h-5 w-5 text-indigo-600 focus:ring-indigo-500 border-slate-400 rounded cursor-pointer flex-shrink-0">
                     <span class="leading-relaxed font-extrabold text-amber-950">
-                        我已確認上述所有規則，了解自身是否具備校隊資格，並願自負本志願表送出後的一切後果。 <span class="text-red-500 font-bold">*</span>
+                        我已確認上述所有規則，並願自負本志願表送出後的一切後果。 <span class="text-red-500 font-bold">*</span>
                     </span>
                 </label>
             </div>
@@ -83,7 +70,7 @@
                         </tr>
                     </thead>
                     <tbody id="club-table-body" class="divide-y divide-slate-100 text-sm text-slate-600">
-                        </tbody>
+                    </tbody>
                 </table>
             </div>
         </section>
@@ -97,13 +84,11 @@
                 <div class="grid grid-cols-1 sm:grid-cols-4 gap-4">
                     <div>
                         <label class="block text-xs font-bold text-slate-500 uppercase tracking-wide mb-1">年級 <span class="text-red-500">*</span></label>
-                        <select required name="grade" class="w-full bg-slate-100 border border-slate-300 rounded-md p-2.5 focus:outline-none cursor-not-allowed">
-                            <option value="7" selected>國一</option>
-                        </select>
+                        <input type="number" required name="grade" min="1" max="9" placeholder="請填寫年級" class="w-full bg-slate-50 border border-slate-300 rounded-md p-2.5 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-slate-500 uppercase tracking-wide mb-1">班級 <span class="text-red-500">*</span></label>
-                        <input type="number" required name="class" min="1" max="17" placeholder="填寫 1 ~ 17" class="w-full bg-slate-50 border border-slate-300 rounded-md p-2.5 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+                        <input type="number" required name="class" min="1" max="30" placeholder="例如：1" class="w-full bg-slate-50 border border-slate-300 rounded-md p-2.5 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-slate-500 uppercase tracking-wide mb-1">座號 <span class="text-red-500">*</span></label>
@@ -120,7 +105,7 @@
                 <h2 class="text-xl font-bold text-slate-900 border-b pb-3 mb-2 flex items-center gap-2">
                     <span class="w-2 h-6 bg-indigo-600 rounded-full"></span> 2. 選填社團志願
                 </h2>
-                <p class="text-xs text-slate-400 mb-4">前 6 志願為必填，其餘（第7~13志願）為選填。請確保選填的社團絕不重複。</p>
+                <p class="text-xs text-slate-400 mb-4">前 6 志願為必填，其餘（第 7 ~ 16 志願）為選填。選填後已選擇的社團將會自動從其他志願中移除。</p>
                 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="volunteer-container">
                 </div>
@@ -135,35 +120,38 @@
     </div>
 
     <footer class="mt-12 text-center">
-        <p class="text-xs text-slate-400">新生社團志願選填系統 © 2026</p>
+        <p class="text-xs text-slate-400">社團志願選填系統 © 2026</p>
     </footer>
 
     <script>
-        // 已自動填入您部署好的 Google Apps Script 網址
-        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyVPyhP91EAjdC9yEuOPFH1cAooz1otpQWH2-8tvSxZ24V7UTk_Bu5o5oc8w4Mi50AD/exec"; 
+        // 請確保此處為您部署好的 Google Apps Script Web App URL
+        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxvgtIdXuHtr_Vsf4xrV8geQ7aBu5mIS2umuLtiWbwskJRDG-cyb9vcMNMdJzw_Ou-C/exec"; 
 
+        // 16 個社團完整資料庫
         const clubsData = [
-            { id: 1, name: "流行舞蹈社", teacher: "許晏瑜", desc: "1.教導時下最流行的ＭＶ舞蹈<br>2.開發舞蹈所必備的律動感、節奏感、肢體協調<br>3.利用時下流行的音樂教導個人風格編舞（choreo）<br>4.歡迎對跳舞充滿熱情、不怕累的同學一同來參與。", notes: "" },
-            { id: 2, name: "籃球社", teacher: "周冠賢", desc: "歡迎喜歡籃球的同學一起來動一動，多運動可增加腦內多巴胺可讓頭腦變更好喔！上課內容從基礎球感練習、運球、上籃、比賽…等來逐漸讓同學習得籃球所需技能。", notes: "" },
-            { id: 3, name: "桌遊社", teacher: "蘇怡綾", desc: "1.讓情緒透過遊戲有個適當出口。<br>2.學習團體合作及人際互動。<br>3.透過遵守遊戲規則，學習三思後行、不衝動行事及增強溝通能力。<br>4.發揮創造力及想像力，培養心智敏銳及自我價值肯定。<br>5.學習在遊戲當中如何運用自己的方式，在合理範圍內去解決問題。", notes: "材料費約 200 元" },
-            { id: 4, name: "茶藝社", teacher: "王學浦", desc: "1.中華茶藝初階課程，透過六大茶類茶葉製作工序介紹，實際品飲台灣各地不同產區，不同季節與海拔高度不同的特色茶品，讓同學們更近一步了解台灣茶文化及初級茶學知識。<br>2.各類品茶器具（茶壺、蓋杯、茶碗及國際鑑定組等）介紹與實際操作使用，學習如何沖泡一壺好茶。<br>3.茶席佈置（簡易茶席擺設）與茶食文化的搭配使用。", notes: "1. 材料費約 400 元<br>2. 需自備 50c.c. 陶瓷品茶杯、茶巾布" },
-            { id: 5, name: "溫馨小棧社", teacher: "邱淑卿", desc: "透過基本縫的教學，培養學生動手做的技能，享受溫馨手工藝創作的美學樂趣，進而增加學生完成作品之自信與成就感。", notes: "1. 材料費約 450 元<br>2. 需針、線、剪刀、保麗龍膠" },
-            { id: 6, name: "手工藝社", teacher: "沈淑芬", desc: "手工藝課包含黏土、串珠、摺紙、蝶古巴特、壓花、不織布、簡易紙藝娃娃、色鉛筆、禪繞畫……等等手作。手作能靜心也能讓學生有發揮獨自創藝作品。", notes: "材料費約 350 元" },
-            { id: 7, name: "動手玩創意社", teacher: "陳惠敏", desc: "動手縫製實作品，透過設計圖像、裁剪與實作縫製，激發想像創造力，培養美學教育融入生活，達到惜物愛物之美德。", notes: "1. 材料費約 450 元<br>2. 需自備針、線、剪刀" },
-            { id: 8, name: "桌球社", teacher: "吳貞萱", desc: "準備好迎接熱血對決了嗎？加入桌球社，學習各種酷炫球技，挑戰速度與反應極限！在一次次精彩的來回攻防中，不但能強健體魄，還能結交志同道合的朋友。拿起球拍，讓我們一起享受桌球的魅力！", notes: "材料費約 50 元" },
-            { id: 9, name: "心靈電影欣賞社", teacher: "謝正忠", desc: "歡迎加入心靈電影欣賞社，一起用電影探索情感、理解生命、觀察社會！我們每次社課會挑選一部富有意義的影片，主題可能是親情、友情、愛與失落，也可能是推理解謎或真實社會議題。透過觀影與討論，學習同理、思考價值、表達想法。", notes: "" },
-            { id: 10, name: "走路有豐社", teacher: "李吟子<br>李勤道", desc: "你認識自己嗎？課程中透過體驗活動與互動，促進師生關係，鼓勵學生們在課室中有更多表達機會。給自己一個生命改變和成長的機會吧！", notes: "" },
-            { id: 11, name: "木工手作社", teacher: "未填", desc: "介紹各式各樣的木工加工工具與設備，讓學生除了上課所學習的工具外，對於其他工具也能夠有更多的認識，並且利用工具將自己設計的設計理念進行實現。", notes: "教材費約 700 元" },
-            { id: 12, name: "法律達人社", teacher: "姚甫岳", desc: "透過法律知識的獲取，讓學生了解生活各面向所需的各項法律常識，避免因無知而觸犯法律，進而提升知法與守法的能力。", notes: "教材費約 150 元" },
-            { id: 13, name: "大橋生態探究社", teacher: "薛照平", desc: "以觀察與研究校園生態、外來種清除及病媒蚊防治為主，透過分組探究、飼養觀察與實作活動。<strong>※ 因活動可能接觸昆蟲及小型生物，害怕蟑螂、蜘蛛等動物的同學請審慎選填。</strong>", notes: "" }
+            { id: 1, name: "舞蹈賞析與實作", teacher: "王曉蘭", desc: "將以影片與實作穿插進行課程，除了讓學生了解如何呈現當代肢體表現，並運用實作課程親身體驗", notes: "" },
+            { id: 2, name: "排球社", teacher: "劉蕙怡", desc: "你喜歡團隊合作、熱血運動和挑戰自我嗎？那就快來加入排球社吧！排球是一項講求默契與技巧的運動，不但能鍛鍊體能，還能學會與隊友互相支持、共同成長。我們會從基本動作開始訓練，如發球、接球、傳球、扣球等，讓你在學習過程中體驗真正的排球魅力！", notes: "" },
+            { id: 3, name: "未來科學社", teacher: "李雅惠", desc: "1.透過課程學習跨領域的知識，將基本物理力學、空氣流體、能量轉換、結構、化學、生物等等相關科學原理，經由科學實驗的接觸中培養科學素養及解決問題的能力。<br>2. 課程中運用「做中學、學中做」的方式，並透過科學知識、科學方法、和科學態度的整合，真正符合十二國教STEAM跨領域的學習方法，培養終身學習的能力。", notes: "1.材料費約700元<br>2.需自備文具用品" },
+            { id: 4, name: "手作點心社", teacher: "王春桂", desc: "1、簡易食材，製作美味點心。<br>2、配合節日，製作應景點心。<br>3、發揮巧思，製作創意點心。", notes: "材料費約1000元" },
+            { id: 5, name: "捲紙藝術社", teacher: "謝婷諠", desc: "捲紙(衍紙) 是一種簡單而實用的生活藝術，運用捲、捏、拼、貼等技法組合完成。常被運用於卡片、包裝、裝飾畫等美工創作。以專用的工具將細長的紙條一圈圈捲起來，再用白膠將一個個小「零件」，組合成各種樣式、形狀創造出美麗的作品。", notes: "1.材料費約350元<br>2.需自備剪刀" },
+            { id: 6, name: "創意色彩美學社", teacher: "許淑妙", desc: "1.認識色彩學：以水彩或壓克力顏料讓學生了解色相環的變化。<br>2.平面紙圖設計：練習畫眉、唇，眼影上色。<br>3.手繪美甲：水染、貼紙、指甲油、貼鑽。<br>4.創意手作：毛巾熊、衛生紙花。<br>5.全臉紙圖彩繪", notes: "材料費約600元" },
+            { id: 7, name: "足球社", teacher: "林志誠", desc: "喜歡奔跑、熱愛挑戰嗎？加入足球社，從基本技巧到團隊合作，享受足球的速度與樂趣，培養體能、自信與永不放棄的精神！", notes: "" },
+            { id: 8, name: "心靈電影欣賞社", teacher: "林明龍", desc: "你是否曾在一部電影中流下感動的眼淚？或因一個故事而重新看見生活的美好？歡迎加入心靈電影欣賞社，一起用電影探索情感、理解生命、觀察社會，發現校園生活中的點點滴滴！<br>我們每次社課會挑選一部富有意義的影片，主題可能是親情、友情、愛與失落，也可能是推理解謎、校園故事或真實社會議題。透過觀影與討論，我們學習同理、思考價值、表達想法，讓心靈變得更寬廣、更成熟。", notes: "" },
+            { id: 9, name: "Scratch創作", teacher: "陳閔琳", desc: "發揮創意製作 Scratch 遊戲，學習程式設計與運算思維。*需參加 Scratch 貓咪盃等相關競賽。", notes: "" },
+            { id: 10, name: "科學探究社", teacher: "李天生", desc: "師生互動建構科學探究計畫，依據觀察、實驗、思考及討論等進行統整性探究說明書之製作，參與相關競賽活動。", notes: "材料費約300元" },
+            { id: 11, name: "木球社", teacher: "林佩怡", desc: "1.木球衍生自高爾夫球運動，動作&規則與其相似<br>2.木球重視身體協調性&情緒管理<br>3.木球可促進新知學習力&專注力<br>4.本社團開訓由教練教導基本動作&規則後自行學習", notes: "" },
+            { id: 12, name: "創意戲劇社", teacher: "林建男", desc: "推廣學生對創意戲劇的學習，以提升學生藝術與人文之統整能力。課程包括戲劇基本認識、戲劇編創、戲劇表演、創意思考、影視欣賞與分析、微電影製作概念與實務。", notes: "" },
+            { id: 13, name: "童軍服務社", teacher: "王郁芬", desc: "童軍是一個充滿榮譽感與責任感的團體，我們學習野外求生技巧、搭帳篷、打繩結、規劃活動，在童軍服務社裡，我們不只是玩，更是在學會如何成為一個有品格、有能力、願意幫助別人的人。只要你願意學、願意付出，就歡迎加入我們，一起冒險、一起成長！", notes: "" },
+            { id: 14, name: "流行舞蹈社", teacher: "許晏瑜", desc: "1.教導時下最流行的ＭＶ舞蹈<br>2.開發舞蹈所必備的律動感、節奏感、肢體協調<br>3.利用時下流行的音樂教導個人風格編舞（choreo）<br>4.歡迎對跳舞充滿熱情、不怕累的同學一同來參與。", notes: "" },
+            { id: 15, name: "木工手作社", teacher: "林永璨", desc: "介紹各式各樣的木工加工工具與設備，讓學生除了上課所學習的工具外，對於其他工具也能夠有更多的認識，並且利用工具將自己設計的設計理念進行實現", notes: "教材費約700元" },
+            { id: 16, name: "油畫棒社", teacher: "陳思葦", desc: "油畫棒是一種色彩鮮豔、容易上手的繪畫媒材，不需繪畫基礎，也能輕鬆完成富有層次感的作品。課程將從基本技巧開始，帶領大家體驗疊色、暈染等創作樂趣，享受藝術帶來的療癒與成就感，零基礎也能安心參加！", notes: "教材費約300元" }
         ];
 
-        // 1. 初始化社團表格
+        // 1. 初始化社團簡介表格
         const tableBody = document.getElementById('club-table-body');
         clubsData.forEach(club => {
             const row = document.createElement('tr');
             row.className = "hover:bg-slate-50 transition";
-            
             const notesText = club.notes || '無';
             const notesClass = club.notes 
                 ? 'text-red-600 font-extrabold bg-red-50/60' 
@@ -172,38 +160,58 @@
             row.innerHTML = `
                 <td class="p-4 text-center font-medium border-r border-slate-100 bg-slate-50/50 text-sm text-slate-600">${club.id}</td>
                 <td class="p-4 font-bold text-indigo-900 text-sm">${club.name}</td>
-                <td class="p-4 text-black font-semibold text-sm leading-tight">${club.teacher}</td>
+                <td class="p-4 text-black font-semibold text-sm">${club.teacher}</td>
                 <td class="p-4 text-sm leading-relaxed text-black">${club.desc}</td>
                 <td class="p-4 text-sm ${notesClass}">${notesText}</td>
             `;
             tableBody.appendChild(row);
         });
 
-        // 2. 初始化 13 個志願選單
+        // 2. 初始化 16 個志願選單與動態過濾機制
         const container = document.getElementById('volunteer-container');
-        for (let i = 1; i <= 13; i++) {
+        const selects = [];
+
+        function updateSelectOptions() {
+            const selectedValues = selects.map(s => s.value).filter(v => v !== "");
+            
+            selects.forEach(currentSelect => {
+                const currentValue = currentSelect.value;
+                currentSelect.innerHTML = `<option value="">-- 請選擇社團 --</option>`;
+                
+                clubsData.forEach(club => {
+                    if (!selectedValues.includes(club.name) || club.name === currentValue) {
+                        const opt = document.createElement('option');
+                        opt.value = club.name;
+                        opt.textContent = `${club.id}. ${club.name}`;
+                        if (club.name === currentValue) opt.selected = true;
+                        currentSelect.appendChild(opt);
+                    }
+                });
+            });
+        }
+
+        for (let i = 1; i <= clubsData.length; i++) {
             const div = document.createElement('div');
             div.className = "flex items-center space-x-3 bg-slate-50 p-3 rounded-lg border border-slate-200 shadow-xs";
             
             const isRequired = i <= 6;
             const requiredBadge = isRequired ? '<span class="text-red-500 font-bold">*</span>' : '<span class="text-slate-400 text-xs">(選填)</span>';
-            const requiredAttr = isRequired ? 'required' : '';
+            
+            const select = document.createElement('select');
+            select.name = `volunteer_${i}`;
+            if (isRequired) select.required = true;
+            select.className = "w-full bg-white border border-slate-300 rounded-md p-2 text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none";
+            
+            select.addEventListener('change', updateSelectOptions);
+            selects.push(select);
 
-            let optionsHtml = `<option value="">-- 請選擇社團 --</option>`;
-            clubsData.forEach(club => {
-                optionsHtml += `<option value="${club.name}">${club.id}. ${club.name}</option>`;
-            });
-
-            div.innerHTML = `
-                <label class="w-24 text-sm font-bold text-slate-700 flex-shrink-0">第 ${i} 志願 ${requiredBadge}</label>
-                <select name="volunteer_${i}" ${requiredAttr} class="w-full bg-white border border-slate-300 rounded-md p-2 text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none">
-                    ${optionsHtml}
-                </select>
-            `;
+            div.innerHTML = `<label class="w-24 text-sm font-bold text-slate-700 flex-shrink-0">第 ${i} 志願 ${requiredBadge}</label>`;
+            div.appendChild(select);
             container.appendChild(div);
         }
+        updateSelectOptions();
 
-        // 3. 表單提交與雲端資料傳送
+        // 3. 表單提交處理
         function handleSubmit(event) {
             event.preventDefault();
             
@@ -226,18 +234,13 @@
             };
 
             const selectedVolunteers = [];
-            for (let i = 1; i <= 13; i++) {
+            for (let i = 1; i <= clubsData.length; i++) {
                 const val = formData.get(`volunteer_${i}`);
                 if (val) selectedVolunteers.push(val);
             }
 
             if (selectedVolunteers.length < 6) {
                 alert("❌ 錯誤：您至少必須填滿 6 個不同的社團志願！");
-                return;
-            }
-            const uniqueVolunteers = new Set(selectedVolunteers);
-            if (uniqueVolunteers.size !== selectedVolunteers.length) {
-                alert("❌ 錯誤：您的志願中有「重複選填」的社團，請重新檢查！");
                 return;
             }
 
@@ -257,12 +260,13 @@
                 body: JSON.stringify(payload)
             })
             .then(() => {
-                alert(`🎉 送出成功！\n---------------------\n【${studentInfo.class}班 ${studentInfo.seat}號 ${studentInfo.name}】同學的志願已成功寫入雲端試算表。`);
+                alert(`🎉 送出成功！\n---------------------\n【${studentInfo.class}班 ${studentInfo.seat}號 ${studentInfo.name}】同學的志願已記錄。`);
                 event.target.reset(); 
                 requiredCheckboxes.forEach(cb => cb.checked = false);
+                updateSelectOptions(); 
             })
             .catch(err => {
-                alert("❌ 傳送失敗，請檢查網路連線或通知學務處協助。");
+                alert("❌ 傳送失敗，請通知學務處協助。");
                 console.error(err);
             })
             .finally(() => {
